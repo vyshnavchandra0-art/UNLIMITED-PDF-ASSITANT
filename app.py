@@ -13,7 +13,7 @@ uploaded_file = st.file_uploader("Upload Any PDF (Textbooks , scanned notes , Sl
 text = ""
 
 if uploaded_file is not None:
-   st.success(f"uploaded:{uploaded_file.name}")({round(uploaded_file.size/(1024*1024) ,2)})  MB"))
+   st.success(f"uploaded: {uploaded_file.name} ({round(uploaded_file.size/(1024*1024) ,2)}  MB"))
 
    if st.button("Generate complete Notes & Quiz"):
        with st.spinner("Uploading PDF to gemini & reading every page ..."):
